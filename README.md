@@ -1,0 +1,62 @@
+# 《从零开始的数学建模》配套代码
+
+本仓库存放系列视频《从零开始的数学建模》的配套 Jupyter Notebook 与零依赖 Python 脚本。每集按独立文件夹组织，**完全自包含**，不依赖任何外部制作工程。
+
+## 目录
+
+| 集数 | 标题 | Notebook（完整版） | 纯标准库脚本（零依赖） | 内容简介 |
+|---|---|---|---|---|
+| 第 1 集 | 培养皿里的 662 | [ep01/ep01.ipynb](ep01/ep01.ipynb) | [ep01/ep01_standalone.py](ep01/ep01_standalone.py) | 前 8 小时指数拟合外推崩溃（46,214 vs 661.8，偏 69.8 倍）、每小时增量 `Δp` 衰减、logistic 承载力模型（`K=665`，误差 `+0.4`）、对数直线 / SSE vs SAE / logit 回归与思考题 |
+
+## 运行方式
+
+1. **零环境一键运行（最省事，推荐首次体验）**
+   直接打开对应集目录下的 `*_standalone.py`（例如 [ep01/ep01_standalone.py](ep01/ep01_standalone.py)），仅使用 Python 3 标准库，无需安装任何第三方包：
+   ```bash
+   python3 ep01/ep01_standalone.py
+   ```
+   也可以直接复制全文到任意在线 Python 解释器运行。
+
+2. **完整 Notebook 交互运行**
+   - **本机运行（Jupyter / VS Code）**：
+     ```bash
+     git clone https://github.com/90574/from-zero-math-modeling.git
+     cd from-zero-math-modeling
+     pip install -r requirements.txt
+     jupyter lab
+     ```
+     打开 `ep01/ep01.ipynb` 即可运行全部文本、公式与图表。
+   - **国内免代理在线运行**：下载对应集数的 `.ipynb` 文件，上传至 **魔搭 ModelScope Notebook**（<https://modelscope.cn>）或同步至 Gitee 后在线打开运行。
+
+## 参考书目与延伸阅读（Reference Books）
+
+> **版权说明**：本仓库仅提供参考书目索引与官方开源教材链接，**不托管也不分发任何商业版权 PDF**。
+
+### 官方免费 / 开源教材（可直接通过官方链接免费阅读或下载）
+
+| 书名 | 作者 | 领域 / 适用阶段 | 官方获取 |
+|---|---|---|---|
+| *Modeling and Simulation in Python* | Allen B. Downey | 离散/连续 Python 数值建模实战（全系列强烈推荐） | [在线版与 Notebook](https://allendowney.github.io/ModSimPy/) · [官方 PDF](https://greenteapress.com/modsimpy/ModSimPy3.pdf) |
+| *Understanding Linear Algebra* | David Austin | 线性代数与应用建模（马尔可夫链、最小二乘、SVD、PCA、动力系统，CC-BY-4.0） | [在线版](https://understandinglinearalgebra.org/) · [官方 PDF](https://understandinglinearalgebra.org/ula.pdf) |
+| *Immersive Linear Algebra* | Jacob Ström, Kalle Åström, Tomas Akenine-Möller | 线性代数几何直觉（带 2D/3D 交互图解） | [免费交互在线版](https://immersivemath.com/ila/index.html) |
+| *Linear Algebra Done Right* (4th ed.) | Sheldon Axler | 线性代数严谨理论参考（Springer 开放获取） | [官方英文 PDF](https://linear.axler.net/LADR4e.pdf) · [官方中文 PDF](https://linear.axler.net/LADR4eChinese.pdf) |
+| *Mathematics for Machine Learning* | Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong | 线代、矩阵分解、向量微积分与数据建模衔接 | [官方免费 PDF](https://mml-book.github.io/book/mml-book.pdf) |
+
+### 经典商业参考书（仅列书目，请通过正版渠道或图书馆查阅）
+
+- **建模主线**：Frank R. Giordano, William P. Fox, Steven B. Horton, *A First Course in Mathematical Modeling* (5th ed., Cengage Learning) —— 本系列建模主线与第 1 集酵母数据转录来源。
+- **线性代数（工科与计算）**：Ron Larson, David C. Falvo, *Elementary Linear Algebra* (Houghton Mifflin Harcourt / Cengage)。
+- **线性代数（Python 实操）**：Makoto Tsukada 等, *Linear Algebra with Python: Theory and Applications* (Springer, 2023)。
+- **线性代数（理论基础）**：Hugo J. Woerdeman, *Linear Algebra: What You Need to Know* (CRC Press, 2021)。
+- **线性代数（应用与最小二乘）**：Stephen Boyd, Lieven Vandenberghe, *Introduction to Applied Linear Algebra: Vectors, Matrices, and Least Squares* (Cambridge University Press)。
+- **线性代数（经典教学）**：Gilbert Strang, *Introduction to Linear Algebra* (Wellesley-Cambridge Press)。
+- **非线性建模与动力系统延伸**：Steven H. Strogatz, *Nonlinear Dynamics and Chaos* (CRC Press)。
+
+## 数据出处
+
+- **第 1 集**：R. Pearl, "The Growth of Population", *Quarterly Review of Biology* 2 (1927): 532–548，转录自 Giordano / Fox / Horton, *A First Course in Mathematical Modeling*, Fig 1.7 & 1.8。（注：承载力 `K = 665` 为教材按趋势估计的上限，实测最高为第 18 小时的 `661.8`。）
+
+## 许可协议
+
+本仓库中的代码与 Notebook 内容采用 [MIT License](LICENSE) 开源。
+

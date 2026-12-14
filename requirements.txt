@@ -1,0 +1,5 @@
+# 仅运行 Notebook 与绘图格需要；*_standalone.py 只用 Python 3 标准库，无需安装。
+numpy>=1.24
+matplotlib>=3.7
+jupyterlab>=4.0
+
