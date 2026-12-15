@@ -11,7 +11,7 @@ Companion Jupyter Notebooks and zero-dependency Python scripts for the video ser
 | Episode 1 | 662 in a Petri Dish | [en/ep01/ep01.ipynb](en/ep01/ep01.ipynb) | [en/ep01/ep01_standalone.py](en/ep01/ep01_standalone.py) | Exponential fit on the first 8 hours and its 18-hour blowup (46,214 vs 661.8 — off by 69.8×), hourly growth `Δp` slowdown, logistic carrying-capacity model (`K=665`, error `+0.4`), log-linearization / SSE vs SAE / logit regression & exercises |
 | Episode 2 | Straightening the Curve | [en/ep02/ep02.ipynb](en/ep02/ep02.ipynb) | [en/ep02/ep02_standalone.py](en/ep02/ep02_standalone.py) | Dropping the time axis (`Δp` vs `p`), two ways to straighten the inverted arch (`Δp/p` vs `p` and `Δp` vs `p(665−p)`), discrete iteration with only `+ − ×`, stable equilibrium in digoxin (`|r|<1`) vs unstable equilibrium in a retirement annuity (`|r|>1`), closed-form solution / oscillation / logistic chaos & 3 exercises |
 
-> Chinese versions are in [ep01/](ep01/) and [ep02/](ep02/) (see [README.md](README.md)).
+> Chinese versions are in [zh/ep01/](zh/ep01/) and [zh/ep02/](zh/ep02/) (see [README.md](README.md)).
 
 ## How to Run
 

@@ -8,16 +8,18 @@
 
 | 集数 | 标题 | Notebook（完整版） | 纯标准库脚本（零依赖） | 内容简介 |
 |---|---|---|---|---|
-| 第 1 集 | 培养皿里的 662 | [ep01/ep01.ipynb](ep01/ep01.ipynb) | [ep01/ep01_standalone.py](ep01/ep01_standalone.py) | 前 8 小时指数拟合外推崩溃（46,214 vs 661.8，偏 69.8 倍）、每小时增量 `Δp` 衰减、logistic 承载力模型（`K=665`，误差 `+0.4`）、对数直线 / SSE vs SAE / logit 回归与思考题 |
-| 第 2 集 | 把弯弓拍直 | [ep02/ep02.ipynb](ep02/ep02.ipynb) | [ep02/ep02_standalone.py](ep02/ep02_standalone.py) | 扔掉时间轴看 `Δp` 对 `p`、两招拍直倒扣弯弓（`Δp/p` 与 `p(665−p)`）、纯加减乘数值滚雪球、地高辛稳定平衡（`|r|<1`）vs 退休年金不稳定平衡（`|r|>1`）、通项公式 / 震荡 / 逻辑斯蒂混沌进阶格与 3 道思考题 |
+| 第 1 集 | 培养皿里的 662 | [zh/ep01/ep01.ipynb](zh/ep01/ep01.ipynb) | [zh/ep01/ep01_standalone.py](zh/ep01/ep01_standalone.py) | 前 8 小时指数拟合外推崩溃（46,214 vs 661.8，偏 69.8 倍）、每小时增量 `Δp` 衰减、logistic 承载力模型（`K=665`，误差 `+0.4`）、对数直线 / SSE vs SAE / logit 回归与思考题 |
+| 第 2 集 | 把弯弓拍直 | [zh/ep02/ep02.ipynb](zh/ep02/ep02.ipynb) | [zh/ep02/ep02_standalone.py](zh/ep02/ep02_standalone.py) | 扔掉时间轴看 `Δp` 对 `p`、两招拍直倒扣弯弓（`Δp/p` 与 `p(665−p)`）、纯加减乘数值滚雪球、地高辛稳定平衡（`|r|<1`）vs 退休年金不稳定平衡（`|r|>1`）、通项公式 / 震荡 / 逻辑斯蒂混沌进阶格与 3 道思考题 |
+
+> 英文版见 [en/ep01/](en/ep01/) 与 [en/ep02/](en/ep02/)（说明见 [README.en.md](README.en.md)）。
 
 ## 运行方式
 
 1. **零环境一键运行（最省事，推荐首次体验）**
-   直接打开对应集目录下的 `*_standalone.py`（例如 [ep01/ep01_standalone.py](ep01/ep01_standalone.py)），仅使用 Python 3 标准库，无需安装任何第三方包：
+   直接打开对应集目录下的 `*_standalone.py`（例如 [zh/ep01/ep01_standalone.py](zh/ep01/ep01_standalone.py)），仅使用 Python 3 标准库，无需安装任何第三方包：
    ```bash
-   python3 ep01/ep01_standalone.py
-   python3 ep02/ep02_standalone.py
+   python3 zh/ep01/ep01_standalone.py
+   python3 zh/ep02/ep02_standalone.py
    ```
    也可以直接复制全文到任意在线 Python 解释器运行。
 
@@ -29,7 +31,7 @@
      pip install -r requirements.txt
      jupyter lab
      ```
-     打开对应集数的 Notebook（如 `ep01/ep01.ipynb`、`ep02/ep02.ipynb`）即可运行全部文本、公式与图表。
+     打开对应集数的 Notebook（如 `zh/ep01/ep01.ipynb`、`zh/ep02/ep02.ipynb`）即可运行全部文本、公式与图表。
    - **国内免代理在线运行**：下载对应集数的 `.ipynb` 文件，上传至 **魔搭 ModelScope Notebook**（<https://modelscope.cn>）或同步至 Gitee 后在线打开运行。
 
 ## 参考书目与延伸阅读（Reference Books）
