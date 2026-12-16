@@ -10,8 +10,9 @@
 |---|---|---|---|---|
 | 第 1 集 | 培养皿里的 662 | [zh/ep01/ep01.ipynb](zh/ep01/ep01.ipynb) | [zh/ep01/ep01_standalone.py](zh/ep01/ep01_standalone.py) | 前 8 小时指数拟合外推崩溃（46,214 vs 661.8，偏 69.8 倍）、每小时增量 `Δp` 衰减、logistic 承载力模型（`K=665`，误差 `+0.4`）、对数直线 / SSE vs SAE / logit 回归与思考题 |
 | 第 2 集 | 把弯弓拍直 | [zh/ep02/ep02.ipynb](zh/ep02/ep02.ipynb) | [zh/ep02/ep02_standalone.py](zh/ep02/ep02_standalone.py) | 扔掉时间轴看 `Δp` 对 `p`、两招拍直倒扣弯弓（`Δp/p` 与 `p(665−p)`）、纯加减乘数值滚雪球、地高辛稳定平衡（`|r|<1`）vs 退休年金不稳定平衡（`|r|>1`）、通项公式 / 震荡 / 逻辑斯蒂混沌进阶格与 3 道思考题 |
+| 第 3 集 | 27 艘对 33 艘：两个互相咬死的数 | [zh/ep03/ep03.ipynb](zh/ep03/ep03.ipynb) | [zh/ep03/ep03_standalone.py](zh/ep03/ep03_standalone.py) | 奥兰多 ⇄ 坦帕租车稳态收敛（7 天锁死 `3000:4000`）、1805 特拉法加海战正面团灭 vs 纳尔逊分批吃掉（稳剩 `12.6` 艘）与兰彻斯特平方律、猫头鹰 vs 老鹰非线性二维刀锋、三家航司 3×3 预告与 3 道思考题 |
 
-> 英文版见 [en/ep01/](en/ep01/) 与 [en/ep02/](en/ep02/)（说明见 [README.en.md](README.en.md)）。
+> 英文版见 [en/ep01/](en/ep01/)、[en/ep02/](en/ep02/) 与 [en/ep03/](en/ep03/)（说明见 [README.en.md](README.en.md)）。
 
 ## 运行方式
 
@@ -20,6 +21,7 @@
    ```bash
    python3 zh/ep01/ep01_standalone.py
    python3 zh/ep02/ep02_standalone.py
+   python3 zh/ep03/ep03_standalone.py
    ```
    也可以直接复制全文到任意在线 Python 解释器运行。
 
@@ -31,7 +33,7 @@
      pip install -r requirements.txt
      jupyter lab
      ```
-     打开对应集数的 Notebook（如 `zh/ep01/ep01.ipynb`、`zh/ep02/ep02.ipynb`）即可运行全部文本、公式与图表。
+     打开对应集数的 Notebook（如 `zh/ep01/ep01.ipynb`、`zh/ep02/ep02.ipynb`、`zh/ep03/ep03.ipynb`）即可运行全部文本、公式与图表。
    - **国内免代理在线运行**：下载对应集数的 `.ipynb` 文件，上传至 **魔搭 ModelScope Notebook**（<https://modelscope.cn>）或同步至 Gitee 后在线打开运行。
 
 ## 参考书目与延伸阅读（Reference Books）
@@ -50,7 +52,7 @@
 
 ### 经典商业参考书（仅列书目，请通过正版渠道或图书馆查阅）
 
-- **建模主线**：Frank R. Giordano, William P. Fox, Steven B. Horton, *A First Course in Mathematical Modeling* (5th ed., Cengage Learning) —— 本系列建模主线，第 1–2 集酵母、地高辛与退休年金数据转录来源。
+- **建模主线**：Frank R. Giordano, William P. Fox, Steven B. Horton, *A First Course in Mathematical Modeling* (5th ed., Cengage Learning) —— 本系列建模主线，第 1–3 集酵母、地高辛、退休年金、租车、特拉法加海战、猫头鹰老鹰与三航司模型数据来源。
 - **线性代数（工科与计算）**：Ron Larson, David C. Falvo, *Elementary Linear Algebra* (Houghton Mifflin Harcourt / Cengage)。
 - **线性代数（Python 实操）**：Makoto Tsukada 等, *Linear Algebra with Python: Theory and Applications* (Springer, 2023)。
 - **线性代数（理论基础）**：Hugo J. Woerdeman, *Linear Algebra: What You Need to Know* (CRC Press, 2021)。
@@ -62,6 +64,7 @@
 
 - **第 1 集**：R. Pearl, "The Growth of Population", *Quarterly Review of Biology* 2 (1927): 532–548，转录自 Giordano / Fox / Horton, *A First Course in Mathematical Modeling*, Fig 1.7 & 1.8。（注：承载力 `K = 665` 为教材按趋势估计的上限，实测最高为第 18 小时的 `661.8`。）
 - **第 2 集**：Giordano / Fox / Horton, *A First Course in Mathematical Modeling*, Ch 1.2–1.3 (Fig 1.7–1.10, Table 1.2, Example 3/4/6, Fig 1.18–1.19)；酵母原始数据源自 R. Pearl (1927)。
+- **第 3 集**：Giordano / Fox / Horton, *A First Course in Mathematical Modeling*, Section 1.4 Systems of Difference Equations (Examples 1–4, Fig 1.24–1.26, Eq. 1.10)。
 
 ## 许可协议
 
