@@ -12,6 +12,7 @@
 | 第 2 集 | 把弯弓拍直 | [zh/ep02/ep02.ipynb](zh/ep02/ep02.ipynb) | [zh/ep02/ep02_standalone.py](zh/ep02/ep02_standalone.py) | 扔掉时间轴看 `Δp` 对 `p`、两招拍直倒扣弯弓（`Δp/p` 与 `p(665−p)`）、纯加减乘数值滚雪球、地高辛稳定平衡（`|r|<1`）vs 退休年金不稳定平衡（`|r|>1`）、通项公式 / 震荡 / 逻辑斯蒂混沌进阶格与 3 道思考题 |
 | 第 3 集 | 27 艘对 33 艘：两个互相咬死的数 | [zh/ep03/ep03.ipynb](zh/ep03/ep03.ipynb) | [zh/ep03/ep03_standalone.py](zh/ep03/ep03_standalone.py) | 奥兰多 ⇄ 坦帕租车稳态收敛（7 天锁死 `3000:4000`）、1805 特拉法加海战正面团灭 vs 纳尔逊分批吃掉（稳剩 `12.6` 艘）与兰彻斯特平方律、猫头鹰 vs 老鹰非线性二维刀锋、三家航司 3×3 预告与 3 道思考题 |
 | 第 4 集 | 矩阵就是收纳盒：从三家航司到谷歌 PageRank | [zh/ep04/ep04.ipynb](zh/ep04/ep04.ipynb) | [zh/ep04/ep04_standalone.py](zh/ep04/ep04_standalone.py) | 三家航司按列线性组合与 `A²⁰` 稳态（100% 垄断仍跌回 `25%`）、3 页/8 页网 PageRank（同 3 票差 `3.44×`）、高斯消元 vs 稀疏迭代差 15 个数量级、删 `7→1` 蜘蛛陷阱归零与 `0.85` 随机传送门修复、`α` 参数实验 |
+| 番外 01 | 拿谷歌搜索算法算穿大富翁 | [zh/sp01/sp01.ipynb](zh/sp01/sp01.ipynb) | [zh/sp01/sp01_standalone.py](zh/sp01/sp01_standalone.py) | 经典美版 40 格大富翁 123 态精确马尔可夫链（前期交 $50 出狱 vs 后期蹲满 3 轮）、20 万步蒙特卡洛交叉验证（最大偏差 `0.0695 pp`）、监狱喷泉与橙色三兄弟（`8.81%` / 3 房 `29.2` 次回本）、深蓝 vs 橙色酒店（`+$690` 仅多 `$0.05/轮`）与后期坐牢避租降幅（`-5.79%`） |
 
 > 英文版见 [en/ep01/](en/ep01/)、[en/ep02/](en/ep02/)、[en/ep03/](en/ep03/) 与 [en/ep04/](en/ep04/)（说明见 [README.en.md](README.en.md)）。
 
@@ -24,6 +25,7 @@
    python3 zh/ep02/ep02_standalone.py
    python3 zh/ep03/ep03_standalone.py
    python3 zh/ep04/ep04_standalone.py
+   python3 zh/sp01/sp01_standalone.py
    ```
    也可以直接复制全文到任意在线 Python 解释器运行。
 
@@ -35,7 +37,7 @@
      pip install -r requirements.txt
      jupyter lab
      ```
-     打开对应集数的 Notebook（如 `zh/ep01/ep01.ipynb`、`zh/ep02/ep02.ipynb`、`zh/ep03/ep03.ipynb`、`zh/ep04/ep04.ipynb`）即可运行全部文本、公式与图表。
+     打开对应集数的 Notebook（如 `zh/ep01/ep01.ipynb`、`zh/ep02/ep02.ipynb`、`zh/ep03/ep03.ipynb`、`zh/ep04/ep04.ipynb`、`zh/sp01/sp01.ipynb`）即可运行全部文本、公式与图表。
    - **国内免代理在线运行**：下载对应集数的 `.ipynb` 文件，上传至 **魔搭 ModelScope Notebook**（<https://modelscope.cn>）或同步至 Gitee 后在线打开运行。
 
 ## 参考书目与延伸阅读（Reference Books）
@@ -68,6 +70,7 @@
 - **第 2 集**：Giordano / Fox / Horton, *A First Course in Mathematical Modeling*, Ch 1.2–1.3 (Fig 1.7–1.10, Table 1.2, Example 3/4/6, Fig 1.18–1.19)；酵母原始数据源自 R. Pearl (1927)。
 - **第 3 集**：Giordano / Fox / Horton, *A First Course in Mathematical Modeling*, Section 1.4 Systems of Difference Equations (Examples 1–4, Fig 1.24–1.26, Eq. 1.10)。
 - **第 4 集**：Giordano / Fox / Horton, *A First Course in Mathematical Modeling*, Ch 1.4 Example 4 (3 Airlines)；David Austin, *Understanding Linear Algebra*, Section 4.5 (Google PageRank)。
+- **番外 01**：经典美版 40 格大富翁（US Classic 1935–2008 标准 16 机会卡 / 16 公益卡牌堆与地租表），基于 123 态精确马尔可夫链与 200,000 步随机模拟交叉验证。
 
 ## 许可协议
 
