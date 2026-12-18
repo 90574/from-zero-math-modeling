@@ -11,8 +11,9 @@
 | 第 1 集 | 培养皿里的 662 | [zh/ep01/ep01.ipynb](zh/ep01/ep01.ipynb) | [zh/ep01/ep01_standalone.py](zh/ep01/ep01_standalone.py) | 前 8 小时指数拟合外推崩溃（46,214 vs 661.8，偏 69.8 倍）、每小时增量 `Δp` 衰减、logistic 承载力模型（`K=665`，误差 `+0.4`）、对数直线 / SSE vs SAE / logit 回归与思考题 |
 | 第 2 集 | 把弯弓拍直 | [zh/ep02/ep02.ipynb](zh/ep02/ep02.ipynb) | [zh/ep02/ep02_standalone.py](zh/ep02/ep02_standalone.py) | 扔掉时间轴看 `Δp` 对 `p`、两招拍直倒扣弯弓（`Δp/p` 与 `p(665−p)`）、纯加减乘数值滚雪球、地高辛稳定平衡（`|r|<1`）vs 退休年金不稳定平衡（`|r|>1`）、通项公式 / 震荡 / 逻辑斯蒂混沌进阶格与 3 道思考题 |
 | 第 3 集 | 27 艘对 33 艘：两个互相咬死的数 | [zh/ep03/ep03.ipynb](zh/ep03/ep03.ipynb) | [zh/ep03/ep03_standalone.py](zh/ep03/ep03_standalone.py) | 奥兰多 ⇄ 坦帕租车稳态收敛（7 天锁死 `3000:4000`）、1805 特拉法加海战正面团灭 vs 纳尔逊分批吃掉（稳剩 `12.6` 艘）与兰彻斯特平方律、猫头鹰 vs 老鹰非线性二维刀锋、三家航司 3×3 预告与 3 道思考题 |
+| 第 4 集 | 矩阵就是收纳盒：从三家航司到谷歌 PageRank | [zh/ep04/ep04.ipynb](zh/ep04/ep04.ipynb) | [zh/ep04/ep04_standalone.py](zh/ep04/ep04_standalone.py) | 三家航司按列线性组合与 `A²⁰` 稳态（100% 垄断仍跌回 `25%`）、3 页/8 页网 PageRank（同 3 票差 `3.44×`）、高斯消元 vs 稀疏迭代差 15 个数量级、删 `7→1` 蜘蛛陷阱归零与 `0.85` 随机传送门修复、`α` 参数实验 |
 
-> 英文版见 [en/ep01/](en/ep01/)、[en/ep02/](en/ep02/) 与 [en/ep03/](en/ep03/)（说明见 [README.en.md](README.en.md)）。
+> 英文版见 [en/ep01/](en/ep01/)、[en/ep02/](en/ep02/)、[en/ep03/](en/ep03/) 与 [en/ep04/](en/ep04/)（说明见 [README.en.md](README.en.md)）。
 
 ## 运行方式
 
@@ -22,6 +23,7 @@
    python3 zh/ep01/ep01_standalone.py
    python3 zh/ep02/ep02_standalone.py
    python3 zh/ep03/ep03_standalone.py
+   python3 zh/ep04/ep04_standalone.py
    ```
    也可以直接复制全文到任意在线 Python 解释器运行。
 
@@ -33,7 +35,7 @@
      pip install -r requirements.txt
      jupyter lab
      ```
-     打开对应集数的 Notebook（如 `zh/ep01/ep01.ipynb`、`zh/ep02/ep02.ipynb`、`zh/ep03/ep03.ipynb`）即可运行全部文本、公式与图表。
+     打开对应集数的 Notebook（如 `zh/ep01/ep01.ipynb`、`zh/ep02/ep02.ipynb`、`zh/ep03/ep03.ipynb`、`zh/ep04/ep04.ipynb`）即可运行全部文本、公式与图表。
    - **国内免代理在线运行**：下载对应集数的 `.ipynb` 文件，上传至 **魔搭 ModelScope Notebook**（<https://modelscope.cn>）或同步至 Gitee 后在线打开运行。
 
 ## 参考书目与延伸阅读（Reference Books）
@@ -65,6 +67,7 @@
 - **第 1 集**：R. Pearl, "The Growth of Population", *Quarterly Review of Biology* 2 (1927): 532–548，转录自 Giordano / Fox / Horton, *A First Course in Mathematical Modeling*, Fig 1.7 & 1.8。（注：承载力 `K = 665` 为教材按趋势估计的上限，实测最高为第 18 小时的 `661.8`。）
 - **第 2 集**：Giordano / Fox / Horton, *A First Course in Mathematical Modeling*, Ch 1.2–1.3 (Fig 1.7–1.10, Table 1.2, Example 3/4/6, Fig 1.18–1.19)；酵母原始数据源自 R. Pearl (1927)。
 - **第 3 集**：Giordano / Fox / Horton, *A First Course in Mathematical Modeling*, Section 1.4 Systems of Difference Equations (Examples 1–4, Fig 1.24–1.26, Eq. 1.10)。
+- **第 4 集**：Giordano / Fox / Horton, *A First Course in Mathematical Modeling*, Ch 1.4 Example 4 (3 Airlines)；David Austin, *Understanding Linear Algebra*, Section 4.5 (Google PageRank)。
 
 ## 许可协议
 
